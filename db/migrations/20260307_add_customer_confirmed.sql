@@ -1,0 +1,1 @@
+ALTER TABLE CakeOrder ADD CustomerConfirmed BIT NOT NULL DEFAULT 0; ALTER TABLE CakeOrder ADD CustomerConfirmedAt DATETIME NULL; ALTER TABLE CakeOrder ADD CompletedAt DATETIME NULL;

@@ -1,0 +1,16 @@
+IF NOT EXISTS (SELECT 1 FROM INFORMATION_SCHEMA.TABLES WHERE TABLE_SCHEMA = 'dbo' AND TABLE_NAME = 'CakeNews')
+BEGIN
+    CREATE TABLE dbo.CakeNews (
+        Id INT IDENTITY(1,1) PRIMARY KEY,
+        Title NVARCHAR(255) NOT NULL,
+        Summary NVARCHAR(1000) NULL,
+        Content NVARCHAR(MAX) NULL,
+        Type NVARCHAR(20) NOT NULL CONSTRAINT DF_CakeNews_Type DEFAULT ('article'),
+        MediaUrl NVARCHAR(1000) NULL,
+        ThumbnailUrl NVARCHAR(1000) NULL,
+        SourceUrl NVARCHAR(1000) NULL,
+        IsActive BIT NOT NULL CONSTRAINT DF_CakeNews_IsActive DEFAULT (1),
+        CreatedDate DATETIME NOT NULL CONSTRAINT DF_CakeNews_CreatedDate DEFAULT (GETDATE()),
+        UpdatedDate DATETIME NULL
+    );
+END

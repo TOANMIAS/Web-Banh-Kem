@@ -1,0 +1,8 @@
+{
+  "name": "Copy of Sweet Cake Shop - Premium Bakery Experience",
+  "description": "A comprehensive React application for a premium bakery shop featuring product browsing, cart management, checkout, user order history, and a robust admin dashboard for order and product management.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone"
+  ]
+}
